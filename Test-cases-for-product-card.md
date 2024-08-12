@@ -1,0 +1,1 @@
+Test cases for product card can be found [here](https://github.com/WitchDevelops/Telia-e-shop/wiki/) 
