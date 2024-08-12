@@ -12,5 +12,7 @@ Optional project requirements can be found [here](https://github.com/WitchDevelo
 
 Project architecture is described [here](https://github.com/WitchDevelops/Telia-e-shop/wiki/Project-architecure).
 
+# QA
 
-# Test cases for product card [here](https://github.com/WitchDevelops/Telia-e-shop/wiki/Test-cases-for-product-card)
+Test cases for product card [here](https://github.com/WitchDevelops/Telia-e-shop/wiki/Test-cases-for-product-card)
+
